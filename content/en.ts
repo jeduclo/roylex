@@ -193,7 +193,7 @@ export const en = {
       { name: "Why we collect it", text: "We use it to answer you and, if you become a client, to open your file." },
       { name: "Who handles it", text: "The site is hosted by Vercel, and form messages are delivered by the email service Resend. These providers may process information outside your province and outside Canada." },
       { name: "How long we keep it", text: "We keep messages for as long as needed to deal with your request and meet our legal obligations, then delete them." },
-      { name: "Your rights", text: "You can ask to see, correct or delete your information, or withdraw your consent, by writing to the person named below." },
+      { name: "Your rights", text: "You can ask to see, correct or delete your information, or withdraw your consent, by writing to the email address below." },
       { name: "Cookies", text: "This site does not use advertising or analytics cookies." },
     ],
     officer: "Person responsible for personal information",

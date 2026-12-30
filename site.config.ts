@@ -20,7 +20,7 @@ export const site = {
     en: "Monday to Friday, 9 a.m. to 4 p.m.",
     fr: "Du lundi au vendredi, de 9 h à 16 h",
   },
-  /** Person responsible for protecting personal information (privacy page). */
+  /** Person responsible for personal information. Appears on the privacy page once filled in. */
   privacyOfficer: "",
   linkedin: "", // full URL, optional
 

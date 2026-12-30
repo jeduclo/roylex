@@ -121,7 +121,7 @@ function Privacy({ lang }: { lang: Locale }) {
         </section>
       ))}
       <dl className="rows">
-        <Detail lang={lang} label={t.officer} value={site.privacyOfficer} />
+        {site.privacyOfficer && <Detail lang={lang} label={t.officer} value={site.privacyOfficer} />}
         <Detail lang={lang} label={dict.contact.email} value={site.email} href={`mailto:${site.email}`} />
       </dl>
     </div>

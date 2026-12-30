@@ -196,7 +196,7 @@ export const fr: Dictionary = {
       { name: "Pourquoi nous les recueillons", text: "Nous les utilisons pour vous répondre et, si vous devenez client, pour ouvrir votre dossier." },
       { name: "Qui les traite", text: "Le site est hébergé par Vercel, et les messages du formulaire sont acheminés par le service de courriel Resend. Ces fournisseurs peuvent traiter des renseignements hors de votre province et hors du Canada." },
       { name: "Combien de temps nous les gardons", text: "Nous gardons les messages le temps de traiter votre demande et de respecter nos obligations légales, puis nous les supprimons." },
-      { name: "Vos droits", text: "Vous pouvez demander à consulter, à corriger ou à faire supprimer vos renseignements, ou retirer votre consentement, en écrivant à la personne nommée ci-dessous." },
+      { name: "Vos droits", text: "Vous pouvez demander à consulter, à corriger ou à faire supprimer vos renseignements, ou retirer votre consentement, en écrivant à l’adresse courriel ci-dessous." },
       { name: "Témoins", text: "Ce site n’utilise aucun témoin (cookie) publicitaire ou d’analyse." },
     ],
     officer: "Personne responsable des renseignements personnels",
