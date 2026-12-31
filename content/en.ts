@@ -154,8 +154,6 @@ export const en = {
     ],
     cpaTitle: "Our work and the CPA’s",
     cpa: "ROYLEX is not a CPA firm and does not issue reports on financial statements. When you need compiled financial statements, a member of the Ordre des CPA du Québec carries out the compilation under a separate engagement letter and signs the report. We prepare the file and work with the CPA through to delivery.",
-    teamTitle: "The team",
-    teamMissing: "names, roles, credentials and short bios (site.config.ts)",
   },
   contact: {
     title: "Write to us",

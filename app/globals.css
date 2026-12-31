@@ -156,7 +156,6 @@ small { display: block; font-size: 0.875rem; font-weight: 400; color: var(--mute
 }
 
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 2rem var(--gap); }
-.team { padding-top: 0; }
 .terms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.75rem var(--gap); }
 .terms dt { font-size: 1.3rem; font-weight: 680; font-stretch: 108%; line-height: 1.2; color: var(--ink); }
 .terms dd { margin-top: 0.6rem; }

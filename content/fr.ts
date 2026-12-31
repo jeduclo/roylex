@@ -157,8 +157,6 @@ export const fr: Dictionary = {
     ],
     cpaTitle: "Notre travail et celui du CPA",
     cpa: "ROYLEX n’est pas un cabinet de CPA et ne délivre aucun rapport sur les états financiers. Lorsqu’il vous faut des états financiers compilés, un membre de l’Ordre des CPA du Québec réalise la compilation selon une lettre de mission distincte et signe le rapport. Nous préparons le dossier et travaillons avec le CPA jusqu’à la remise.",
-    teamTitle: "L’équipe",
-    teamMissing: "noms, fonctions, titres professionnels et courtes biographies (site.config.ts)",
   },
   contact: {
     title: "Nous écrire",

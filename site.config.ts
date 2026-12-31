@@ -23,13 +23,6 @@ export const site = {
   /** Person responsible for personal information. Appears on the privacy page once filled in. */
   privacyOfficer: "",
   linkedin: "", // full URL, optional
-
-  /** Shown on the About page. Add one entry per person. */
-  team: [] as {
-    name: string;
-    role: { en: string; fr: string };
-    bio: { en: string; fr: string };
-  }[],
 };
 
 /** Public address of the site. Vercel fills in the second value by itself. */

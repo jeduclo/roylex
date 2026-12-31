@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { Closing, Detail, Missing, PageHead } from "@/components/blocks";
+import { Closing, Detail, PageHead } from "@/components/blocks";
 import { ContactForm } from "@/components/ContactForm";
 import { getDictionary, pageMetadata, pageSlugs, paths, type Locale, type PageKey } from "@/lib/i18n";
 import { site } from "@/site.config";
@@ -58,23 +58,6 @@ function About({ lang }: { lang: Locale }) {
         <h2>{t.cpaTitle}</h2>
         <p className="lead">{t.cpa}</p>
       </section>
-      {(site.team.length > 0 || !site.published) && (
-        <section className="wrap section split team">
-          <h2>{t.teamTitle}</h2>
-          {site.team.length > 0 ? (
-            <dl className="terms">
-              {site.team.map((m) => (
-                <div key={m.name}>
-                  <dt>{m.name}<small>{m.role[lang]}</small></dt>
-                  <dd>{m.bio[lang]}</dd>
-                </div>
-              ))}
-            </dl>
-          ) : (
-            <p><Missing lang={lang} what={t.teamMissing} /></p>
-          )}
-        </section>
-      )}
       <Closing lang={lang} />
     </>
   );
